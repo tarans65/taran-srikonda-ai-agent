@@ -1,0 +1,14 @@
+name = "taran-srikonda-ai-agent"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "MY_AI_AGENT"
+class_name = "MyAIAgent"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["MyAIAgent"]
